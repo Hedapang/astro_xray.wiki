@@ -10,7 +10,7 @@ Welcome to the astro_xray wiki!
 
 2. **Or you can use Cone Search to retrieve data at: https://erosita.mpe.mpg.de/edr/eROSITAObservations/ConeSearch/**
 
-**Type the R.A. & Dec. of your target and click 'query', and a table of observations will appear if the given position is covered by EDR.**
+   **Type the R.A. & Dec. of your target and click 'query', and a table of observations will appear if the given position is covered by EDR.**
 
 ![草稿纸-2的副本](https://user-images.githubusercontent.com/128575488/233011676-2d4b0b83-843d-4e79-a7e2-d3dd903b6e28.jpg)
 ****
